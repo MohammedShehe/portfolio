@@ -6,65 +6,65 @@
 
     <!-- Main Pages -->
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#home</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#home</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#about</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#about</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#projects</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#projects</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#skills</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#skills</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#experience</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#experience</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#certificates</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#certificates</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/#contact</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/#contact</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <!-- Thank You Page -->
     <url>
-        <loc>https://mohammedshehe.github.io/portfolio/thank-you.html</loc>
-        <lastmod>2026-01-15</lastmod>
+        <loc>https://molittle.fourbrothers.online/thank-you.html</loc>
+        <lastmod>2026-11-01</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

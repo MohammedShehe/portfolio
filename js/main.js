@@ -1,10 +1,30 @@
 // ========================
-// PROJECT DATA - COMPLETE WITH LIVINKEY + MEDITRACK + FOUR BROTHERS
+// PROJECT DATA - COMPLETE WITH ZANLUX + FBBMS + LIVINKEY + MEDITRACK + FOUR BROTHERS
 // ========================
 const projectsData = [
     // ============================================================
     // LEVEL 1: COMPLETED & DEPLOYED PROJECTS (LIVE)
     // ============================================================
+    {
+        title: "ZanLux Scents - Luxury Perfume Store",
+        description: "A luxury perfume and fragrance storefront for ZanLux Scents in Dodoma, Tanzania (\"The Essence Of Elegance\"). Customers browse the catalogue with no signup and place orders with just a name and phone number. Products, prices, photos, stock and page content are managed live from FBBMS, and every order reaches the shop admins instantly so they can contact the customer and complete the sale. Includes WhatsApp ordering and order tracking.",
+        technologies: "HTML5, CSS3, JavaScript, Bootstrap 5, REST API, Node.js, MySQL, Cloudinary",
+        category: "fullstack",
+        image: "images/zanlux.png",
+        link: "https://zanlux.online",
+        status: "live",
+        featured: true
+    },
+    {
+        title: "FBBMS - Four Brothers Business Management System",
+        description: "A multi-business management platform that runs several shops from one place (currently ZanLux Scents and Four Brothers Sports Center). Role-based access for Developer, Super Admin and Sub Admin, with email sign-in codes. Includes point of sale, sales history, stock ledger, expenses, website orders, reports with charts and CSV/print export, audit trail and team permissions. Built to be fraud-resistant: sales can only be voided (never edited or deleted), receipts are sequential, and stock is deducted in the same database transaction as the sale.",
+        technologies: "HTML, CSS, JavaScript, Bootstrap 5, Chart.js, Node.js, Express.js, MySQL, JWT, Server-Sent Events, Cloudinary, Zoho SMTP",
+        category: "fullstack",
+        image: "images/fbbms-v2.png",
+        link: "https://management.fourbrothers.online",
+        status: "live",
+        featured: true
+    },
     {
         title: "Livinkey - PG Management Platform",
         description: "A comprehensive PG management platform with admin console, public website, backend API, and mobile applications. Features include tenant/guest management, billing, payments, maintenance requests, document management, feedback system, and real-time notifications.",
@@ -30,15 +50,6 @@ const projectsData = [
         category: "fullstack",
         image: "images/HatTrick.jpeg",
         link: "https://hattrickscents.online",
-        status: "live"
-    },
-    {
-        title: "Business Management System",
-        description: "A full-stack business management system with user authentication with 2 Factor Authentication, Three different Interfaces for three different user roles.",
-        technologies: "HTML, CSS, JS, Node.js, MySQL",
-        category: "fullstack",
-        image: "images/fbbms.png",
-        link: "https://management.fourbrothers.online",
         status: "live"
     },
     {
@@ -189,6 +200,7 @@ function renderProjects(category = 'all') {
                     <img src="${imagePath}" alt="${project.title}" loading="eager" 
                          onerror="this.style.display='none'; this.parentElement.style.backgroundImage='linear-gradient(135deg, #6c2bd9, #4a1a9e)'">
                     ${isLive ? '<span style="position:absolute;top:12px;right:12px;z-index:5;background:#00ff88;color:#000;padding:4px 12px;border-radius:20px;font-size:0.7rem;font-weight:700;">🔴 LIVE</span>' : ''}
+                    ${project.featured ? '<span style="position:absolute;top:12px;left:12px;z-index:5;background:linear-gradient(135deg,#6c2bd9,#00d4ff);color:#fff;padding:4px 12px;border-radius:20px;font-size:0.7rem;font-weight:700;">✨ NEW</span>' : ''}
                 </div>
                 <div class="project-card-body">
                     <h3>${project.title}</h3>
@@ -275,39 +287,45 @@ function initPdfPreview() {
 // CHATBOT - FULL DATA WITH LIVINKEY + MEDITRACK + FOUR BROTHERS
 // ========================
 const botResponses = {
-    about: "Mohammed Aminu Shehe is a passionate full-stack web and mobile developer born on 12th June 2005. He completed his Diploma in CSE with CGPA 8.6 (86%) and is now pursuing B.Tech in CSE at Lovely Professional University, Punjab. He worked as a Full-Stack Developer at Livinkey in Phagwara, completed a 4-month internship at NyotaTech Hub in Zanzibar (Jan 2026 - May 2026) and a 2-months training at eGovernment Agency, Zanzibar.",
+    about: "Mohammed Aminu Shehe is a passionate full-stack web and mobile developer born on 12th June 2005. He completed his Diploma in CSE with CGPA 8.6 (86%) and is now pursuing B.Tech in CSE at Lovely Professional University, Punjab. He is the developer behind FBBMS and the ZanLux Scents website, worked as a Full-Stack Developer at Livinkey in Phagwara, completed a 4-month internship at NyotaTech Hub in Zanzibar (Jan 2026 - May 2026) and a 2-months training at eGovernment Agency, Zanzibar.",
     
     skills: "MO has expertise in: HTML/CSS (95%), JavaScript (90%), Dart (85%), Python (85%), PHP (85%), Flutter (85%), React (85%), Node.js (80%), Firebase (80%), Bootstrap (95%), Git/GitHub (90%), UI/UX Design (85%), RESTful APIs (85%), and Problem Solving (90%).",
     
-    projects: "MO has developed 13+ projects including: \n🔹 Livinkey - A comprehensive PG management platform with admin console, public website, backend API, and mobile apps. (LIVE: livinkey.com & admin.livinkey.com) \n🔹 Livinkey App - Cross-platform Flutter mobile app for tenants and guests with FCM push notifications. (LIVE) \n🔹 Four Brothers – Elegant family storytelling website with GSAP scrollytelling for the Four Brothers of Fuoni Kisimani, Zanzibar. (LIVE) \n🔹 MediTrack – Full-stack medicine reminder & caregiver platform (Flutter + Node.js + MySQL) with AI chat, dose tracking, family roles and reports. \n🔹 Hat-Trick Scents - E-commerce website for luxury perfumes. (LIVE) \n🔹 Business Management System - Full-stack system with role-based access. (LIVE) \n🔹 GameNest - Gaming platform. (LIVE) \n🔹 Portfolio Website - Personal portfolio. (LIVE) \n🔹 SalahStreaks - Islamic gamification mobile app. \n🔹 Digital Health Tracker - Mobile health monitoring app. \n🔹 Football Club System - Team management platform. \n🔹 VitalSign Pro - Healthcare management system. \n🔹 ABC Medicos Pharmacy - Pharmacy management. \n🔹 MiniMarket E-Commerce - Grocery store platform. \n🔹 Dynamic Form Generator - Form builder tool.",
+    projects: "MO has developed 16+ projects including: \n🔹 ZanLux Scents - Luxury perfume store in Dodoma, Tanzania with live catalogue and instant orders, powered by FBBMS. (LIVE: zanlux.online) \n🔹 FBBMS - Four Brothers Business Management System: multi-business platform with POS, stock, orders, reports and role-based access. (LIVE: management.fourbrothers.online) \n🔹 Livinkey - A comprehensive PG management platform with admin console, public website, backend API, and mobile apps. (LIVE: livinkey.com & admin.livinkey.com) \n🔹 Livinkey App - Cross-platform Flutter mobile app for tenants and guests with FCM push notifications. (LIVE) \n🔹 Four Brothers – Elegant family storytelling website with GSAP scrollytelling for the Four Brothers of Fuoni Kisimani, Zanzibar. (LIVE) \n🔹 MediTrack – Full-stack medicine reminder & caregiver platform (Flutter + Node.js + MySQL) with AI chat, dose tracking, family roles and reports. \n🔹 Hat-Trick Scents - E-commerce website for luxury perfumes. (LIVE) \n🔹 GameNest - Gaming platform. (LIVE) \n🔹 Portfolio Website - Personal portfolio. (LIVE) \n🔹 SalahStreaks - Islamic gamification mobile app. \n🔹 Digital Health Tracker - Mobile health monitoring app. \n🔹 Football Club System - Team management platform. \n🔹 VitalSign Pro - Healthcare management system. \n🔹 ABC Medicos Pharmacy - Pharmacy management. \n🔹 MiniMarket E-Commerce - Grocery store platform. \n🔹 Dynamic Form Generator - Form builder tool.",
     
+    zanlux: "ZanLux Scents is a luxury perfume and fragrance store in Dodoma, Tanzania, with the motto \"The Essence Of Elegance\". MO built its public website (HTML, CSS, JavaScript and Bootstrap 5). Visitors browse without signing up and order with just their name and phone number. Products, prices, photos, stock and page content come live from FBBMS, and each order reaches the shop admins instantly so they can contact the customer and update the status. Live at zanlux.online.",
+
+    fbbms: "FBBMS (Four Brothers Business Management System) is a multi-business platform MO built with Node.js, Express and MySQL. \n🔹 Roles: Developer, Super Admin (per business) and Sub Admin (shopkeepers with custom permissions). \n🔹 Point of sale, stock ledger, expenses, website orders, and reports with charts and CSV/print export. \n🔹 Anti-fraud design: sales can only be voided, receipts are sequential, and stock is deducted in the same transaction as the sale. \n🔹 Live updates with Server-Sent Events, product photos on Cloudinary, and email sign-in codes. \nIt currently runs ZanLux Scents and Four Brothers Sports Center. Live at management.fourbrothers.online.",
+
     livinkey: "Livinkey is a comprehensive PG management platform that I developed. It includes: \n🔹 Public Website (livinkey.com) - PG search, feedback, chatbot, and booking. \n🔹 Admin Console (admin.livinkey.com) - Full management of tenants, guests, bills, payments, PGs, maintenance, documents, and feedbacks. \n🔹 Backend API - RESTful API with Node.js, Express, MySQL, JWT authentication, OTP verification, and role-based access control. \n🔹 Mobile Apps - Flutter apps for tenants and guests with push notifications (FCM), bill management, maintenance requests, document uploads, and feedback. (LIVE)",
     
     meditrack: "MediTrack is a full-stack medicine reminder and caregiver platform I built. \n🔹 Flutter mobile app with beautiful UI, dark/light mode, real-time dose tracking, streaks, and notifications. \n🔹 Caregiver & family member roles so relatives can monitor patients. \n🔹 AI chatbot for medicine questions and support. \n🔹 Node.js + Express + MySQL backend with JWT auth, OTP, reports, preference system, and dose logs. \n🔹 Privacy-focused features including terms & privacy pages.",
     
     fourbrothers: "Four Brothers is an elegant family storytelling website I created for my family in Fuoni Kisimani, Zanzibar. It features pinned scrollytelling chapters for each family member (Father, Mother and the four brothers), GSAP + ScrollTrigger animations, a progress rail, and a warm, timeless design that celebrates unity and legacy since 2003.",
     
-    experience: "MO's experience includes: \n1. Full-Stack Developer at Livinkey (Aug 2026 - Sept 2026) - Built a comprehensive PG management platform with admin console, public website, backend API, and mobile apps. Implemented JWT authentication with OTP and RBAC. \n2. Mobile Development Intern at NyotaTech Hub (Jan-May 2026) - Built Flutter apps including SalahStreaks with Firebase integration and state management using Provider. \n3. Full-Stack Web Training at eGovernment Agency (Jul-Aug 2025) - Built responsive UIs and RESTful APIs using Node.js and Express.",    
+    experience: "MO's experience includes: \n1. Developer of FBBMS & ZanLux (2026 - Present) - Built the multi-business management platform and the ZanLux Scents storefront in Dodoma, Tanzania. \n2. Full-Stack Developer at Livinkey (Aug 2026 - Sept 2026) - Built a comprehensive PG management platform with admin console, public website, backend API, and mobile apps. Implemented JWT authentication with OTP and RBAC. \n3. Mobile Development Intern at NyotaTech Hub (Jan-May 2026) - Built Flutter apps including SalahStreaks with Firebase integration and state management using Provider. \n4. Full-Stack Web Training at eGovernment Agency (Jul-Aug 2025) - Built responsive UIs and RESTful APIs using Node.js and Express.",    
     
     education: "MO's Education: \n🎓 B.Tech in Computer Science Engineering - Lovely Professional University (2026-Present) - Currently in Second Year \n🎓 Diploma in Computer Science Engineering - Lovely Professional University (2023-2026) - Completed with CGPA 8.6 (86%) \n🎓 Higher Secondary Education - Science Stream (2020-2023) - Zanzibar, Tanzania",
     
     certificates: "MO holds 7 certificates: \n1. My Curriculum Vitae \n2. Summer Training Certificate (eGAZ) \n3. JavaScript Advanced Concepts \n4. Cyber Security - Hackafest \n5. Kali Linux & Windows Hacking \n6. eGAZ Industrial Training \n7. NyotaTech Hub Internship.",
     
-    contact: "You can reach MO via: \n📧 Email: molittle1011@gmail.com \n📱 Phone: +255 677 532 140 \n📍 Location: Fuoni, Zanzibar \n💬 WhatsApp: +255 677 532 140 \nAlso connect on GitHub, LinkedIn, Instagram, and Twitter.",
+    contact: "You can reach MO via: \n📧 Email: developer@fourbrothers.online \n📱 Phone: +255 677 532 140 \n📍 Location: Fuoni, Zanzibar \n💬 WhatsApp: +255 677 532 140 \nAlso connect on GitHub, LinkedIn, Instagram, and Twitter.",
     
     future: "MO plans to complete his B.Tech in CSE (2029), then pursue a Master's degree or industry roles. His goal is to become a tech lead and eventually start his own tech company focusing on innovative health-tech and fintech solutions. He's currently working on expanding SalahStreaks and MediTrack.",
     
     hobbies: "MO is a football enthusiast who enjoys playing and watching football. He also loves reading tech blogs, exploring new technologies, and contributing to open-source projects. In his free time, he works on Islamic apps to benefit the Ummah.",
     
-    achievements: "MO's achievements include: \n✅ Completing Diploma in CSE with CGPA 8.6 (86%) \n✅ Working as Full-Stack Developer at Livinkey \n✅ Completing 2 prestigious internships \n✅ Developing 13+ production-ready projects \n✅ Winning Hackafest cybersecurity quiz \n✅ Getting certified in 7 technologies \n✅ Building Livinkey - a full-scale PG management platform \n✅ Building MediTrack - medicine & caregiver platform \n✅ Building Four Brothers family storytelling website \n✅ Building SalahStreaks with 50+ daily active users \n✅ Successfully deploying multiple live projects \n✅ Currently pursuing B.Tech in CSE"
+    achievements: "MO's achievements include: \n✅ Completing Diploma in CSE with CGPA 8.6 (86%) \n✅ Working as Full-Stack Developer at Livinkey \n✅ Completing 2 prestigious internships \n✅ Developing 16+ production-ready projects \n✅ Winning Hackafest cybersecurity quiz \n✅ Getting certified in 7 technologies \n✅ Building FBBMS - a multi-business management platform now running live shops \n✅ Building the ZanLux Scents online store \n✅ Building Livinkey - a full-scale PG management platform \n✅ Building MediTrack - medicine & caregiver platform \n✅ Building Four Brothers family storytelling website \n✅ Building SalahStreaks with 50+ daily active users \n✅ Successfully deploying multiple live projects \n✅ Currently pursuing B.Tech in CSE"
 };
 
 const keywordMapping = {
-    about: ["about", "background", "who", "information", "tell me", "introduce", "bio", "profile"],
-    skills: ["skill", "technology", "tech", "expertise", "proficient", "know", "languages", "frameworks"],
-    projects: ["project", "work", "portfolio", "built", "developed", "creation", "app", "application", "salahstreaks", "hat-trick", "e-commerce", "livinkey", "meditrack", "four brothers", "fourbrothers"],
+    zanlux: ["zanlux", "zan lux", "zanlux.online", "perfume store", "fragrance store"],
+    fbbms: ["fbbms", "business management", "management system", "management.fourbrothers", "four brothers business", "sports center", "sports centre"],
     livinkey: ["livinkey", "pg management", "admin.livinkey", "property management", "tenant management", "livinkey app"],
     meditrack: ["meditrack", "medicine", "reminder", "caregiver", "dose", "medication", "health tracker"],
+    about: ["about", "background", "who", "information", "tell me", "introduce", "bio", "profile"],
+    skills: ["skill", "technology", "tech", "expertise", "proficient", "know", "languages", "frameworks"],
+    projects: ["project", "work", "portfolio", "built", "developed", "creation", "app", "application", "salahstreaks", "hat-trick", "e-commerce", "livinkey", "meditrack", "four brothers", "fourbrothers", "zanlux", "fbbms"],
     fourbrothers: ["four brothers", "fourbrothers", "family", "zanzibar", "fuoni", "kisimani", "storytelling", "scrollytelling"],
     experience: ["experience", "intern", "internship", "work", "job", "career", "professional"],
     education: ["education", "study", "student", "school", "college", "university", "lpu", "degree", "cgpa"],
@@ -562,7 +580,64 @@ function initSmoothScroll() {
 }
 
 // ========================
-// CONTACT FORM - AJAX VERSION (FIXED)
+// MAIL (FormSubmit free service) - shared sender
+// ========================
+const MAIL_TO = 'developer@fourbrothers.online';
+const MAIL_ENDPOINT = 'https://formsubmit.co/ajax/' + MAIL_TO;
+
+// Returns { ok: boolean, reason: 'sent' | 'activation' | 'rejected' | 'network', message?: string }
+async function sendMail(form, subject) {
+    const formData = new FormData(form);
+    formData.append('_subject', subject);
+    formData.append('_template', 'table');
+    formData.append('_captcha', 'false');
+    // reply straight to the visitor from your inbox
+    const visitor = formData.get('email');
+    if (visitor) formData.append('_replyto', visitor);
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20000);
+
+    try {
+        const response = await fetch(MAIL_ENDPOINT, {
+            method: 'POST',
+            body: formData,
+            headers: { 'Accept': 'application/json' },
+            signal: controller.signal
+        });
+
+        let data = null;
+        try { data = await response.json(); } catch (_) { /* non-JSON reply */ }
+
+        // FormSubmit answers with success: "true" / "false" (string) and a message.
+        const flag = data && data.success;
+        const success = flag === true || flag === 'true';
+        const msg = (data && data.message) ? String(data.message) : '';
+
+        if (response.ok && success) return { ok: true, reason: 'sent' };
+        if (/activat/i.test(msg)) return { ok: false, reason: 'activation', message: msg };
+        return { ok: false, reason: 'rejected', message: msg };
+    } catch (err) {
+        console.error('Mail error:', err);
+        return { ok: false, reason: 'network' };
+    } finally {
+        clearTimeout(timer);
+    }
+}
+
+function mailFailureText(result) {
+    const fallback = 'You can also email me directly at ' + MAIL_TO + '.';
+    if (result.reason === 'activation') {
+        return 'The mail service is being activated right now. Please try again in a few minutes, or email me directly at ' + MAIL_TO + '.';
+    }
+    if (result.reason === 'network') {
+        return 'Network error. Please check your connection and try again. ' + fallback;
+    }
+    return 'Your message could not be sent. Please try again. ' + fallback;
+}
+
+// ========================
+// CONTACT FORM - AJAX VERSION
 // ========================
 function initContactForm() {
     const form = document.getElementById('contactForm');
@@ -577,31 +652,12 @@ function initContactForm() {
         submitBtn.innerHTML = '<span>Sending...</span><i class="fas fa-spinner fa-spin"></i>';
         submitBtn.disabled = true;
 
-        const formData = new FormData(form);
-        formData.append('_subject', 'New Contact Form Submission from Portfolio');
-        formData.append('_template', 'table');
-        formData.append('_captcha', 'false');
+        const result = await sendMail(form, 'New Contact Form Submission from Portfolio');
 
-        try {
-            const response = await fetch('https://formsubmit.co/ajax/molittle1011@gmail.com', {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Accept': 'application/json'
-                }
-            });
-
-            if (response.ok) {
-                // Force redirect to thank-you page
-                window.location.href = 'https://molittle.fourbrothers.online/thank-you.html';
-            } else {
-                alert('Something went wrong. Please try again.');
-                submitBtn.innerHTML = originalText;
-                submitBtn.disabled = false;
-            }
-        } catch (error) {
-            console.error('Form submission error:', error);
-            alert('Network error. Please try again later.');
+        if (result.ok) {
+            window.location.href = 'thank-you.html';
+        } else {
+            alert(mailFailureText(result));
             submitBtn.innerHTML = originalText;
             submitBtn.disabled = false;
         }
@@ -609,7 +665,7 @@ function initContactForm() {
 }
 
 // ========================
-// NEWSLETTER FORM - AJAX VERSION (FIXED)
+// NEWSLETTER FORM - AJAX VERSION
 // ========================
 function initNewsletter() {
     const form = document.getElementById('newsletterForm');
@@ -625,32 +681,12 @@ function initNewsletter() {
         btn.style.pointerEvents = 'none';
         btn.style.opacity = '0.7';
 
-        const formData = new FormData(form);
-        formData.append('_subject', 'New Newsletter Subscription');
-        formData.append('_template', 'table');
-        formData.append('_captcha', 'false');
+        const result = await sendMail(form, 'New Newsletter Subscription');
 
-        try {
-            const response = await fetch('https://formsubmit.co/ajax/molittle1011@gmail.com', {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Accept': 'application/json'
-                }
-            });
-
-            if (response.ok) {
-                // Force redirect to thank-you page
-                window.location.href = 'https://molittle.fourbrothers.online/thank-you.html';
-            } else {
-                alert('Something went wrong. Please try again.');
-                btn.innerHTML = originalIcon;
-                btn.style.pointerEvents = 'auto';
-                btn.style.opacity = '1';
-            }
-        } catch (error) {
-            console.error('Newsletter error:', error);
-            alert('Network error. Please try again later.');
+        if (result.ok) {
+            window.location.href = 'thank-you.html';
+        } else {
+            alert(mailFailureText(result));
             btn.innerHTML = originalIcon;
             btn.style.pointerEvents = 'auto';
             btn.style.opacity = '1';
@@ -720,7 +756,9 @@ function logKeywords() {
         'Node.js Developer',
         'LPU CSE Student',
         'Zanzibar Developer',
-        'Tanzania Developer'
+        'Tanzania Developer',
+        'ZanLux Scents',
+        'FBBMS'
     ];
     console.log('🔑 Primary Keywords:', keywords.join(', '));
 }

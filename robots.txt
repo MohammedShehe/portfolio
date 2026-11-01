@@ -7,7 +7,7 @@ Disallow: /thank-you.html
 Disallow: /files/
 
 # Sitemap location
-Sitemap: https://mohammedshehe.github.io/portfolio/sitemap.xml
+Sitemap: https://molittle.fourbrothers.online/sitemap.xml
 
 # Crawl-delay for search engines
 # Googlebot: crawl-delay: 1
