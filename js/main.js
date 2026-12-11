@@ -27,20 +27,29 @@ const projectsData = [
     },
     {
         title: "Livinkey - PG Management Platform",
-        description: "A comprehensive PG management platform with admin console, public website, backend API, and mobile applications. Features include tenant/guest management, billing, payments, maintenance requests, document management, feedback system, and real-time notifications.",
+        description: "A complete PG management platform: tenant and guest management, billing and payments, maintenance, documents and notices. Delivered end to end as an admin console, public website, backend API and mobile apps.",
         technologies: "HTML, CSS, JavaScript, Node.js, Express.js, MySQL, Flutter, Firebase Cloud Messaging",
         category: "fullstack",
         image: "images/livinkey.png",
         link: "https://livinkey.com",
+        links: [
+            { label: "Website", href: "https://livinkey.com", icon: "fas fa-globe" },
+            { label: "Get the App", href: "#livinkey-app", icon: "fas fa-mobile-screen", internal: true }
+        ],
         status: "live"
     },
     {
-        title: "Livinkey App",
-        description: "A cross-platform mobile application for PG tenants and guests built with Flutter. Features include real-time push notifications (FCM), bill viewing and payment proof submission, maintenance request management, document uploads, and feedback system. Provides a seamless experience for managing stay-related activities on the go.",
+        title: "Livinkey App - iOS & Android",
+        description: "The Livinkey mobile app for PG tenants and guests, published on the App Store and Google Play. Pay bills and upload payment proof, download receipts, raise maintenance requests with photos, manage documents and receive real-time push notifications.",
         technologies: "Flutter, Dart, Firebase Cloud Messaging, Provider, Dio, Shared Preferences",
         category: "mobile",
         image: "images/livinkey_app.jpg",
-        link: "https://drive.google.com/file/d/1YyoBdhQfP614eVjayC3VYXHSl2c5YRxa/view?usp=drive_link",
+        link: "https://apps.apple.com/in/app/livinkey/id6843593806",
+        links: [
+            { label: "App Store", href: "https://apps.apple.com/in/app/livinkey/id6843593806", icon: "fab fa-apple", store: true },
+            { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.livinkey.app", icon: "fab fa-google-play", store: true }
+        ],
+        badge: "Live on iOS & Android",
         status: "live"
     },
     {
@@ -161,7 +170,6 @@ const projectsData = [
 // RENDER PROJECTS
 // ========================
 function renderProjects(category = 'all') {
-    console.log('🔄 Rendering projects with category:', category);
     
     const projectsGrid = document.getElementById('projectsGrid');
     
@@ -199,8 +207,8 @@ function renderProjects(category = 'all') {
                 <div class="project-card-image" style="background-image: url('${imagePath}'); background-size: cover; background-position: center; background-color: #6c2bd9;">
                     <img src="${imagePath}" alt="${project.title}" loading="eager" 
                          onerror="this.style.display='none'; this.parentElement.style.backgroundImage='linear-gradient(135deg, #6c2bd9, #4a1a9e)'">
-                    ${isLive ? '<span style="position:absolute;top:12px;right:12px;z-index:5;background:#00ff88;color:#000;padding:4px 12px;border-radius:20px;font-size:0.7rem;font-weight:700;">🔴 LIVE</span>' : ''}
-                    ${project.featured ? '<span style="position:absolute;top:12px;left:12px;z-index:5;background:linear-gradient(135deg,#6c2bd9,#00d4ff);color:#fff;padding:4px 12px;border-radius:20px;font-size:0.7rem;font-weight:700;">✨ NEW</span>' : ''}
+                    ${isLive ? `<span class="badge badge-live"><i class="badge-dot"></i>${project.badge || 'Live'}</span>` : ''}
+                    ${project.featured ? '<span class="badge badge-featured">Featured</span>' : ''}
                 </div>
                 <div class="project-card-body">
                     <h3>${project.title}</h3>
@@ -210,17 +218,18 @@ function renderProjects(category = 'all') {
                             `<span class="project-tag">${tech.trim()}</span>`
                         ).join('')}
                     </div>
-                    <a href="${project.link}" target="_blank" rel="noopener" class="btn-primary" style="padding: 10px 25px; font-size: 0.85rem;">
-                        <span>${isLive ? 'Visit Site' : 'View Project'}</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+                    <div class="project-actions">
+                        ${(project.links && project.links.length ? project.links : [{ label: isLive ? 'Visit Site' : 'View Project', href: project.link, icon: 'fas fa-arrow-up-right-from-square' }]).map((l, idx) => `
+                        <a href="${l.href}" ${l.internal ? '' : 'target="_blank" rel="noopener noreferrer"'} class="${idx === 0 ? 'btn-primary' : 'btn-outline'} project-btn" aria-label="${l.label} - ${project.title}">
+                            <i class="${l.icon || 'fas fa-arrow-right'}"></i><span>${l.label}</span>
+                        </a>`).join('')}
+                    </div>
                 </div>
             </div>
         `;
     }
     
     projectsGrid.innerHTML = html;
-    console.log('✅ Projects rendered successfully! Total:', filtered.length);
 }
 
 // ========================
@@ -287,7 +296,7 @@ function initPdfPreview() {
 // CHATBOT - FULL DATA WITH LIVINKEY + MEDITRACK + FOUR BROTHERS
 // ========================
 const botResponses = {
-    about: "Mohammed Aminu Shehe is a passionate full-stack web and mobile developer born on 12th June 2005. He completed his Diploma in CSE with CGPA 8.6 (86%) and is now pursuing B.Tech in CSE at Lovely Professional University, Punjab. He is the developer behind FBBMS and the ZanLux Scents website, worked as a Full-Stack Developer at Livinkey in Phagwara, completed a 4-month internship at NyotaTech Hub in Zanzibar (Jan 2026 - May 2026) and a 2-months training at eGovernment Agency, Zanzibar.",
+    about: "Mohammed Aminu Shehe is a passionate full-stack web and mobile developer. He completed his Diploma in CSE with CGPA 8.6 (86%) and is now pursuing B.Tech in CSE at Lovely Professional University, Punjab. He is the developer behind FBBMS and the ZanLux Scents website, worked as a Full-Stack Developer at Livinkey in Phagwara, completed a 4-month internship at NyotaTech Hub in Zanzibar (Jan 2026 - May 2026) and a 2-months training at eGovernment Agency, Zanzibar.",
     
     skills: "MO has expertise in: HTML/CSS (95%), JavaScript (90%), Dart (85%), Python (85%), PHP (85%), Flutter (85%), React (85%), Node.js (80%), Firebase (80%), Bootstrap (95%), Git/GitHub (90%), UI/UX Design (85%), RESTful APIs (85%), and Problem Solving (90%).",
     
@@ -297,7 +306,7 @@ const botResponses = {
 
     fbbms: "FBBMS (Four Brothers Business Management System) is a multi-business platform MO built with Node.js, Express and MySQL. \n🔹 Roles: Developer, Super Admin (per business) and Sub Admin (shopkeepers with custom permissions). \n🔹 Point of sale, stock ledger, expenses, website orders, and reports with charts and CSV/print export. \n🔹 Anti-fraud design: sales can only be voided, receipts are sequential, and stock is deducted in the same transaction as the sale. \n🔹 Live updates with Server-Sent Events, product photos on Cloudinary, and email sign-in codes. \nIt currently runs ZanLux Scents and Four Brothers Sports Center. Live at management.fourbrothers.online.",
 
-    livinkey: "Livinkey is a comprehensive PG management platform that I developed. It includes: \n🔹 Public Website (livinkey.com) - PG search, feedback, chatbot, and booking. \n🔹 Admin Console (admin.livinkey.com) - Full management of tenants, guests, bills, payments, PGs, maintenance, documents, and feedbacks. \n🔹 Backend API - RESTful API with Node.js, Express, MySQL, JWT authentication, OTP verification, and role-based access control. \n🔹 Mobile Apps - Flutter apps for tenants and guests with push notifications (FCM), bill management, maintenance requests, document uploads, and feedback. (LIVE)",
+    livinkey: "Livinkey is a complete PG management platform that I built end to end. It includes: \n• Public website - livinkey.com \n• Admin console - admin.livinkey.com (tenants, guests, bills, payments, PGs, maintenance, documents, feedback) \n• Backend API - Node.js, Express, MySQL, JWT, OTP verification and role-based access \n• Mobile app (Flutter) - push notifications, bills and payments, maintenance requests and documents. \n\nDownload: <a href=\"https://apps.apple.com/in/app/livinkey/id6843593806\" target=\"_blank\" rel=\"noopener noreferrer\">App Store (iOS)</a> | <a href=\"https://play.google.com/store/apps/details?id=com.livinkey.app\" target=\"_blank\" rel=\"noopener noreferrer\">Google Play (Android)</a>",
     
     meditrack: "MediTrack is a full-stack medicine reminder and caregiver platform I built. \n🔹 Flutter mobile app with beautiful UI, dark/light mode, real-time dose tracking, streaks, and notifications. \n🔹 Caregiver & family member roles so relatives can monitor patients. \n🔹 AI chatbot for medicine questions and support. \n🔹 Node.js + Express + MySQL backend with JWT auth, OTP, reports, preference system, and dose logs. \n🔹 Privacy-focused features including terms & privacy pages.",
     
@@ -698,7 +707,6 @@ function initNewsletter() {
 // INITIALIZE ALL
 // ========================
 function initializeApp() {
-    console.log('🚀 Initializing app...');
     renderProjects();
     initFilters();
     initPdfPreview();
@@ -711,7 +719,6 @@ function initializeApp() {
     initSmoothScroll();
     initContactForm();
     initNewsletter();
-    console.log('✅ App initialized successfully!');
 }
 
 if (document.readyState === 'loading') {
@@ -721,27 +728,17 @@ if (document.readyState === 'loading') {
 }
 
 window.addEventListener('load', () => {
-    console.log('📱 Window loaded');
     renderProjects();
 });
 
-console.log('✅ main.js loaded successfully!');
-console.log('📊 Total projects:', projectsData.length);
 
 // ========================
 // SEO & ANALYTICS
 // ========================
 function validateSchema() {
-    console.log('🔍 Schema markup loaded successfully');
-    console.log('📊 Person Schema: Name - Mohammed Aminu Shehe');
-    console.log('📊 Organization Schema: Portfolio');
-    console.log('📊 Website Schema: Active');
-    console.log('📊 Breadcrumb Schema: Active');
 }
 
 function logSitemapInfo() {
-    console.log('📄 Sitemap URL: https://molittle.fourbrothers.online/sitemap.xml');
-    console.log('🤖 robots.txt: https://molittle.fourbrothers.online/robots.txt');
 }
 
 function logKeywords() {
@@ -760,7 +757,6 @@ function logKeywords() {
         'ZanLux Scents',
         'FBBMS'
     ];
-    console.log('🔑 Primary Keywords:', keywords.join(', '));
 }
 
 function validatePageMetadata() {
@@ -768,16 +764,11 @@ function validatePageMetadata() {
     const desc = document.querySelector('meta[name="description"]');
     const keywords = document.querySelector('meta[name="keywords"]');
     
-    console.log('📋 Page Title:', title);
-    console.log('📋 Meta Description:', desc ? desc.content : 'Missing!');
-    console.log('📋 Meta Keywords:', keywords ? keywords.content : 'Missing!');
 }
 
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('🚀 SEO Configuration Loaded');
     validateSchema();
     validatePageMetadata();
     logKeywords();
     logSitemapInfo();
-    console.log('✅ SEO setup complete!');
 });

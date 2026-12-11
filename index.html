@@ -18,6 +18,10 @@
     <meta name="googlebot" content="index, follow">
     <link rel="canonical" href="https://molittle.fourbrothers.online/">
     
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Theme Color -->
     <meta name="theme-color" content="#6c2bd9">
     
@@ -26,7 +30,7 @@
     <!-- ============================================ -->
     <meta property="og:title" content="Mohammed Aminu Shehe | Full-Stack & Mobile Developer">
     <meta property="og:description" content="Full-Stack Web & Mobile Developer portfolio of Mohammed Aminu Shehe. CSE student at LPU with expertise in Flutter, React, Node.js, and Dart.">
-    <meta property="og:image" content="https://molittle.fourbrothers.online/images/MO.jpeg">
+    <meta property="og:image" content="https://molittle.fourbrothers.online/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://molittle.fourbrothers.online/">
@@ -40,7 +44,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Mohammed Aminu Shehe | Full-Stack & Mobile Developer">
     <meta name="twitter:description" content="Portfolio of Mohammed Aminu Shehe - Full-Stack Web & Mobile Developer, CSE Student at LPU">
-    <meta name="twitter:image" content="https://molittle.fourbrothers.online/images/MO.jpeg">
+    <meta name="twitter:image" content="https://molittle.fourbrothers.online/images/og-image.jpg">
     <meta name="twitter:site" content="@mo_little11">
     <meta name="twitter:creator" content="@mo_little11">
     
@@ -54,23 +58,13 @@
         "name": "Mohammed Aminu Shehe",
         "alternateName": ["MO11", "MO Dev", "Mohammed Shehe"],
         "jobTitle": "Full-Stack Web & Mobile Developer",
-        "birthDate": "2005-06-12",
-        "birthPlace": {
-            "@type": "Place",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Zanzibar",
-                "addressCountry": "Tanzania"
-            }
-        },
-        "address": {
+                "address": {
             "@type": "PostalAddress",
             "addressLocality": "Fuoni",
             "addressRegion": "Zanzibar",
             "addressCountry": "Tanzania"
         },
         "email": "developer@fourbrothers.online",
-        "telephone": "+255677532140",
         "url": "https://molittle.fourbrothers.online/",
         "sameAs": [
             "https://github.com/mohammedshehe",
@@ -173,16 +167,26 @@
         "@type": "WebSite",
         "name": "Mohammed Aminu Shehe Portfolio",
         "url": "https://molittle.fourbrothers.online/",
-        "description": "Portfolio of Mohammed Aminu Shehe - Full-Stack Web & Mobile Developer",
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://molittle.fourbrothers.online/?q={search_term_string}",
-            "query-input": "required name=search_term_string"
-        }
+        "description": "Portfolio of Mohammed Aminu Shehe - Full-Stack Web & Mobile Developer"
     }
     </script>
     
     <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Livinkey",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS, Android",
+        "description": "Mobile app for PG tenants and guests: bills and payments, maintenance requests, documents and notices.",
+        "url": "https://livinkey.com",
+        "installUrl": ["https://apps.apple.com/in/app/livinkey/id6843593806", "https://play.google.com/store/apps/details?id=com.livinkey.app"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@type": "Person", "name": "Mohammed Aminu Shehe" }
+    }
+    </script>
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -213,7 +217,7 @@
     <!-- ============================================ -->
     <!-- FONTS & ICONS                               -->
     <!-- ============================================ -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" preload>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- ============================================ -->
@@ -235,10 +239,7 @@
         <div class="loader-text">LOADING</div>
     </div>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
+    
     <!-- Navigation -->
     <nav class="navbar futuristic-nav" role="navigation" aria-label="Main Navigation">
         <div class="nav-container">
@@ -281,16 +282,16 @@
                 <span class="line-1"><span class="text-gradient">Mohammed</span></span>
                 <span class="line-2"><span class="text-gradient-secondary">Aminu Shehe</span></span>
             </h1>
-            <p class="hero-subtitle">Full-Stack Web & Mobile Developer | Football Enthusiast | CSE Student at LPU</p>
+            <p class="hero-subtitle">Full-Stack Web &amp; Mobile Developer &middot; Flutter, React &amp; Node.js &middot; CSE at LPU</p>
             
             <div class="hero-cta">
                 <a href="#projects" class="btn-primary neon-btn">
                     <span>View My Work</span>
                     <i class="fas fa-arrow-right"></i>
                 </a>
-                <a href="#about" class="btn-secondary glass-btn">
-                    <i class="fas fa-user"></i>
-                    <span>About Me</span>
+                <a href="files/CV.pdf" class="btn-secondary glass-btn" download>
+                    <i class="fas fa-download"></i>
+                    <span>Download CV</span>
                 </a>
             </div>
             
@@ -356,10 +357,10 @@
                     
                     <div class="about-details">
                         <div class="detail-item">
-                            <i class="fas fa-calendar-alt"></i>
+                            <i class="fas fa-briefcase"></i>
                             <div>
-                                <strong>Birthday</strong>
-                                <span>12th June 2005</span>
+                                <strong>Availability</strong>
+                                <span>Freelance projects</span>
                             </div>
                         </div>
                         <div class="detail-item">
@@ -387,7 +388,7 @@
                             <i class="fas fa-phone"></i>
                             <div>
                                 <strong>Phone</strong>
-                                <span>+255 677 532 140</span>
+                                <span><a href="tel:+255677532140" style="color:inherit;text-decoration:none;">+255 677 532 140</a></span>
                             </div>
                         </div>
                         <div class="detail-item">
@@ -431,6 +432,39 @@
         </div>
     </section>
 
+    <!-- Livinkey App Showcase -->
+    <section id="livinkey-app" class="app-showcase" aria-labelledby="appShowcaseTitle">
+        <div class="section-container">
+            <div class="app-showcase-grid">
+                <div class="app-showcase-text">
+                    <span class="section-badge">Featured Product</span>
+                    <h2 class="section-title" id="appShowcaseTitle">Livinkey <span class="text-gradient">on iOS &amp; Android</span></h2>
+                    <p class="app-showcase-lead">A mobile app that puts everyday PG living in one place. I designed and built it end to end, from the Flutter apps to the Node.js API and admin console behind it.</p>
+                    <ul class="app-feature-list">
+                        <li><i class="fas fa-check"></i> Pay bills by UPI and upload payment proof</li>
+                        <li><i class="fas fa-check"></i> Receipts as downloadable PDFs</li>
+                        <li><i class="fas fa-check"></i> Maintenance requests with photos and service slots</li>
+                        <li><i class="fas fa-check"></i> Documents, notices and real-time push notifications</li>
+                    </ul>
+                    <div class="store-buttons">
+                        <a class="store-btn" href="https://apps.apple.com/in/app/livinkey/id6843593806" target="_blank" rel="noopener noreferrer" aria-label="Download Livinkey on the App Store">
+                            <i class="fab fa-apple"></i><span><small>Download on the</small><strong>App Store</strong></span>
+                        </a>
+                        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.livinkey.app" target="_blank" rel="noopener noreferrer" aria-label="Get Livinkey on Google Play">
+                            <i class="fab fa-google-play"></i><span><small>Get it on</small><strong>Google Play</strong></span>
+                        </a>
+                    </div>
+                    <a class="app-showcase-link" href="https://livinkey.com" target="_blank" rel="noopener noreferrer">Visit livinkey.com <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="app-showcase-phones" aria-hidden="false">
+                    <img class="phone phone-side" src="images/app-payments.jpg" width="420" height="911" alt="Livinkey app payments screen" loading="lazy">
+                    <img class="phone phone-main" src="images/app-home.jpg" width="420" height="911" alt="Livinkey app home dashboard" loading="lazy">
+                    <img class="phone phone-side" src="images/app-maintenance.jpg" width="420" height="911" alt="Livinkey app maintenance request screen" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Skills Section -->
     <section id="skills" class="skills futuristic-skills">
         <div class="section-container">
@@ -450,7 +484,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">HTML/CSS</span>
-                                <span class="skill-percentage">95%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 95%"></div>
@@ -459,7 +493,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">JavaScript</span>
-                                <span class="skill-percentage">90%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 90%"></div>
@@ -468,7 +502,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Dart</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -477,7 +511,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Python</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -486,7 +520,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Java</span>
-                                <span class="skill-percentage">80%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 80%"></div>
@@ -495,7 +529,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">PHP</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -513,7 +547,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Flutter</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -522,7 +556,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">React</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -531,7 +565,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Node.js</span>
-                                <span class="skill-percentage">80%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 80%"></div>
@@ -540,7 +574,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Firebase</span>
-                                <span class="skill-percentage">80%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 80%"></div>
@@ -549,7 +583,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Bootstrap</span>
-                                <span class="skill-percentage">95%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 95%"></div>
@@ -558,7 +592,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Git/GitHub</span>
-                                <span class="skill-percentage">90%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 90%"></div>
@@ -576,7 +610,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">UI/UX Design</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -585,7 +619,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Responsive Design</span>
-                                <span class="skill-percentage">95%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 95%"></div>
@@ -594,7 +628,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">RESTful APIs</span>
-                                <span class="skill-percentage">85%</span>
+                                <span class="skill-percentage">Advanced</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 85%"></div>
@@ -603,7 +637,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Problem Solving</span>
-                                <span class="skill-percentage">90%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 90%"></div>
@@ -612,7 +646,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Team Collaboration</span>
-                                <span class="skill-percentage">95%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 95%"></div>
@@ -621,7 +655,7 @@
                         <div class="skill-item">
                             <div class="skill-info">
                                 <span class="skill-name">Communication</span>
-                                <span class="skill-percentage">90%</span>
+                                <span class="skill-percentage">Expert</span>
                             </div>
                             <div class="skill-bar">
                                 <div class="skill-progress" style="width: 90%"></div>
@@ -672,7 +706,7 @@
                             <li>Implemented secure JWT authentication with OTP verification and RBAC</li>
                             <li>Built admin console for managing tenants, guests, bills, PGs, maintenance, documents, and feedbacks</li>
                             <li>Developed cross-platform mobile apps with real-time push notifications (FCM)</li>
-                            <li>Deployed live at livinkey.com and admin.livinkey.com</li>
+                            <li>Deployed live at <a href="https://livinkey.com" target="_blank" rel="noopener noreferrer">livinkey.com</a> and published the mobile app on the <a href="https://apps.apple.com/in/app/livinkey/id6843593806" target="_blank" rel="noopener noreferrer">App Store</a> and <a href="https://play.google.com/store/apps/details?id=com.livinkey.app" target="_blank" rel="noopener noreferrer">Google Play</a></li>
                         </ul>
                     </div>
                 </div>
@@ -870,7 +904,7 @@
                             <i class="fas fa-phone"></i>
                             <div>
                                 <strong>Phone</strong>
-                                <span>+255 677 532 140</span>
+                                <span><a href="tel:+255677532140" style="color:inherit;text-decoration:none;">+255 677 532 140</a></span>
                             </div>
                         </div>
                         <div class="contact-item">
@@ -996,7 +1030,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Mohammed Aminu Shehe. All Rights Reserved.</p>
-                <p class="footer-tech">Made with <i class="fas fa-heart"></i> Love - #1011</p>
+                <p class="footer-tech">Designed &amp; developed by Mohammed Aminu Shehe</p>
             </div>
         </div>
     </footer>
